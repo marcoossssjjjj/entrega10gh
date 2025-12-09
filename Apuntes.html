@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	    <meta charset="UTF-8">
+	    <title>Hoja de Apuntes</title>
+	
+	    <script type="text/javascript">
+	        function ejemploValidacion() {
+	            //Validacion de lo que queramos (EJ: DNI)
+	                return false; // Detiene el envío del formulario
+	            }
+	            return true; // Permite el envío
+	    </script>
+	</head>
+
+	<body>
+	
+	    <header>
+	        <table> <!-- Crear tabla -->
+	            <tr> <!-- Fila -->
+	                <td><!-- Columna -->
+	               		 <img src="enlaceALaImagen.png"  alt="Texto si falla la imagen">
+	                </td>
+	                <td>
+	                	<h1>Título Principal</h1> <!-- Titulo 1, 2(h2), 3(h3)... -->
+	                </td>
+	            </tr>
+	        </table>
+	    </header>
+	
+	    <nav> <!-- Barra de navegación -->
+	        <a href="index.html">Ir a Inicio</a> <!-- href añade el enlace al texto que ponemos despues, dentro del <a> --> 
+	        <a href="google.com">Ir a Google</a>
+	    </nav>
+	    
+	    <hr> <!-- Linea horizontal en la pagina -->
+	
+	    <section> <!-- Nueva sección -->
+	        <h2>Subtítulo (H2)</h2>
+	        
+	        <article> <!-- Artículo -->
+	            <h3>Título de nivel 3</h3>
+	            <p> <!-- Párrafo -->
+	                Texto normal.
+	                Aquí bajo de línea sin cambiar de párrafo.<br> <!-- salto de línea -->
+	                Seguimos escribiendo.
+	            </p>
+	        </article>
+	
+	        <aside> <!-- Info lateral -->
+	            <p>Datos curiosos o información lateral.</p>
+	        </aside>
+	    </section>
+	
+	    <hr>
+	
+	    <form name="miFormulario" action="destino_servidor" method="post" onsubmit="return ejemploValidacion()">
+	    <!-- Creamos un formulario con action, destino, metodo post(oculto) y ondubmit para validar (p.ej. DNI) -->
+	        
+	        <h3>Zona de Formulario</h3>
+	
+	        <p>
+	            <label for="miInputUnico">Escribe tu nombre:</label> <!-- Label hace que si tocas el tecto te lleve a su caja -->
+	            <input type="text" id="miInputUnico" name="nombreUsuario" placeholder="Ej: Pepe" required>
+	            <!-- usa input para crear una caja de typo text para que se pueda escribir, un nombre de usuario y el
+	            placeholder que es lo que aparece en el interior de la caja como ejemplo de lo que debes poner-->
+	        </p>
+	
+	        <p>
+	            <label>Elige una opción:</label>
+	            <select name="opcionElegida"> <!-- Usa select para una caja con distintas opciones a escoger -->
+	                <option value="A">Opción A (Se envía A)</option> <!-- usamos option para escribir cada opcion de la
+	                caja de seleccion y se le da un calue que sera lo que se envia más el texto que es lo que se ve -->
+	                <option value="B">Opción B (Se envía B)</option>
+	            </select>
+	        </p>
+	
+	        <p>
+	            <input type="submit" value="Enviar Datos"> 
+	            <input type="reset" value="Limpiar">
+	            <!-- El input es un boton de tipo submit para enviar o reset
+	            para reiniciar y el valor es el nombre que verá el usuario en cada botón -->
+	        </p>
+	
+	    </form>
+	
+	    <hr>
+	    
+	    <footer><!-- Pie de página -->
+	        <p align="center"> <!-- Usa align center para ponerlo en el medio -->
+	            &copy; 2025 Mi Web de Estudio. <br> <!-- &copy pone el logo de copyright -->
+	            Contacto: <a href="mailto:yo@email.com">yo@email.com</a> <!-- mailto: sirve para que al clicar
+	            salga directamente para enviar correo a la direccion que pongas, seguido del texto que saldrá -->
+	        </p>
+	    </footer>
+	
+	</body>
+</html>
